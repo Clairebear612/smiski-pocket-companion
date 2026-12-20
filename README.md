@@ -1,8 +1,55 @@
-# smiski-pocket-companion
-An interactive short C++ game feauturing ASCII art, character moods, and object oriente programming.
+# 💚 Smiski Pocket Companion
 
-You found a tiny smiski pocket pet! Your options can control what you want your companionship to do!
+A cozy, interactive terminal-based virtual pet game inspired by 
+Smiski glow-in-the-dark figurines, developed entirely in C++.
 
-Name your smiski
-Pick an option between 1-7 
-See how your smiski is feeling for every option 
+Create your own little companion, give it a name, and interact 
+with it through different activities and emotions!
+
+## 🌱 Character Preview
+
+```text
+ .-----.
+(^  _  ^)
+/|     |\
+ |     |
+ /     \
+```
+
+## 🍵 Features
+
+- Customize your Smiski's name
+- Feed your Smiski a cookie
+- Give your Smiski a cozy matcha drink
+- Put your Smiski to sleep
+- Poke your Smiski to see its reaction
+- Turn the room lights on and off
+- Summon a Mini Smiski companion
+- Experience different ASCII character poses
+- Enjoy green-colored terminal text
+
+## 🎮 Gameplay Controls
+
+| Option | Action |
+|--------|--------|
+| 1 | Feed |
+| 2 | Drink |
+| 3 | Sleep |
+| 4 | Poke |
+| 5 | Flip lights |
+| 6 | Mini Smiski |
+| 7 | Goodbye |
+
+For the best experience, use a terminal that supports ANSI colors.
+
+## 💻 Technologies Used
+
+- C++
+- ASCII Art
+- ANSI Terminal Color Codes
+- Standard C++ Libraries
+
+
+## 👩🏻‍💻 Developer
+
+Created by Clarise Walkup
